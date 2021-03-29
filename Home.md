@@ -1,6 +1,6 @@
 Nowire Wiki
 
-[Nowire Internals](https://github.com/thedunston/nowire/wiki/Internals-and-Prerequisites)
+[Nowire Internals](https://github.com/thedunston/nowire/wiki/Nowire-Internals)
 
 [Prerequisites](https://github.com/thedunston/nowire/wiki/Prerequisites)
 
