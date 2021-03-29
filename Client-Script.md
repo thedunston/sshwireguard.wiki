@@ -10,7 +10,9 @@ and
 
 The ping_ip should be a host that the user can ping when they connect to the VPN to test their connectivity is working.
 
-#### On the VPN peers
+## On the VPN peers
+
+### Linux
 
 Run the script:  
 
@@ -22,5 +24,9 @@ The command will check to ensure all the appropriate packages are installed, dow
 
 <pre>sudo bash client-nowire.sh -i</pre>
 
+### Powershell
+
 The Powershell script will elevate the user if they are not running as an administrator.
+
+Double-click on the Powershell script and a menu will appear with the available options.
 
